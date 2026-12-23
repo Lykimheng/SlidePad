@@ -1,0 +1,8 @@
+# The built app and Xcode's build cache; ./build.sh recreates them
+build/
+
+# Personal Xcode settings, such as window layout and breakpoints
+xcuserdata/
+*.xcuserstate
+
+.DS_Store
